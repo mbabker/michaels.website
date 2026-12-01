@@ -19,8 +19,5 @@ pmOnFail: ignore
 # not dragged across a breaking boundary. Drop an entry once every dependent has moved
 # past it on its own.
 overrides:
-  # fontless asks for ^0.27.0 and the fix only exists in 0.28.1, so this one does cross a
-  # breaking boundary. The rest of the tree is already on 0.28, so the override dedupes to
-  # the version vite and rolldown are building against rather than introducing a new one.
-  esbuild@0.27: '>=0.28.1' # GHSA-g7r4-m6w7-qqqr
-  ws@8: '>=8.21.0' # GHSA-96hv-2xvq-fx4p
+  # @tailwindcss/typography pins exactly 6.0.10; the fix is a minor release on the same major.
+  postcss-selector-parser@6: '^6.1.5' # GHSA-rj75-hqrm-r3gf
