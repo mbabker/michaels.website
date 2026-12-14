@@ -6,7 +6,7 @@ allowBuilds:
   unrs-resolver: true
 # pnpm already defaults to a one-day release age, but Dependabot only reads an explicit
 # value here when deciding how far to gate the transitive dependencies it re-resolves.
-minimumReleaseAge: 1440
+minimumReleaseAge: 10080
 # Security patches for transitive dependencies. Dependabot cannot raise these itself on a
 # pnpm project, so each entry pins the lowest patched release for an open advisory. The
 # selectors are scoped per major so packages that legitimately sit on an older major are
