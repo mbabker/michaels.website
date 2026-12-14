@@ -21,3 +21,7 @@ pmOnFail: ignore
 overrides:
   # @tailwindcss/typography pins exactly 6.0.10; the fix is a minor release on the same major.
   postcss-selector-parser@6: '^6.1.5' # GHSA-rj75-hqrm-r3gf
+# Agent skills a package ships are linked into .claude/skills/ only once approved here (pnpm approve).
+permissions:
+  '@nuxtjs/sitemap':
+    skills: true
