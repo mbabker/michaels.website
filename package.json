@@ -2,9 +2,9 @@
     "private": true,
     "engines": {
         "node": ">=26.13.0",
-        "pnpm": ">=12.27.0"
+        "pnpm": ">=12.29.0"
     },
-    "packageManager": "pnpm@12.27.0+sha512.49a274cf0cd4b3674b4f03c089f686cd7437083d35f4393146f9262c1b3bb7cede18743b849b4d28c48b693952597e8f59da02115c53142b691e38e852088d05",
+    "packageManager": "pnpm@12.29.0+sha512.deae9ae2928a517c74b622f46829a861265c024d8a26f0900d551a894f026951b8c3a8bfa09cccda152d354adae29fdea33667f67ad6b19c079450a5239a2871",
     "name": "michaels.website",
     "type": "module",
     "scripts": {
@@ -21,29 +21,30 @@
     "dependencies": {
         "@nuxt/content": "3.17.0",
         "@nuxt/fonts": "1.2.2",
-        "@nuxt/icon": "2.6.4",
+        "@nuxt/icon": "2.6.5",
         "@nuxt/image": "2.2.1",
-        "@nuxtjs/color-mode": "4.1.0",
-        "@nuxtjs/sitemap": "9.2.0",
+        "@nuxtjs/color-mode": "4.2.0",
+        "@nuxtjs/sitemap": "9.4.0",
         "@tailwindcss/typography": "0.5.20",
         "nuxt": "4.7.1",
         "tailwindcss": "4.3.5",
-        "vue": "3.5.46",
-        "vue-router": "5.6.0"
+        "vue": "3.5.47",
+        "vue-router": "5.7.1"
     },
     "devDependencies": {
         "@iconify-json/fa7-brands": "1.2.4",
-        "@iconify-json/material-symbols": "1.2.101",
+        "@iconify-json/material-symbols": "1.2.103",
         "@iconify-json/ph": "1.2.2",
         "@iconify-json/uil": "1.2.3",
+        "@nuxt/devtools": "4.3.0",
         "@nuxt/eslint": "1.17.0",
         "@tailwindcss/vite": "4.3.5",
-        "@types/node": "26.6.11",
+        "@types/node": "26.6.12",
         "better-sqlite3": "13.2.0",
-        "eslint": "10.16.0",
-        "eslint-config-prettier": "10.1.9",
+        "eslint": "10.17.0",
+        "eslint-config-prettier": "10.2.0",
         "eslint-plugin-prettier": "5.5.7",
-        "prettier": "3.10.1",
+        "prettier": "3.10.3",
         "prettier-plugin-tailwindcss": "0.8.1",
         "typescript": "6.0.3"
     }

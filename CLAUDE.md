@@ -51,4 +51,4 @@ Page titles and descriptions come from Nuxt Content v3 frontmatter — a top-lev
 
 ## Requirements
 
-Node >= 26.13.0, pnpm >= 12.27.0
+Node >= 26.13.0, pnpm >= 12.29.0
